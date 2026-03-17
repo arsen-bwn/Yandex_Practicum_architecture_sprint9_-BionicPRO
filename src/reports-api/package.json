@@ -1,0 +1,6 @@
+{
+  "name": "reports-api",
+  "version": "1.0.0",
+  "description": "Reports API stub (full implementation — в задании 2)",
+  "main": "server.js"
+}
